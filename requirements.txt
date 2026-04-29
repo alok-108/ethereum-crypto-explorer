@@ -1,0 +1,6 @@
+ecdsa
+py_ecc
+eth_utils
+eth_typing
+gradio
+pytest
